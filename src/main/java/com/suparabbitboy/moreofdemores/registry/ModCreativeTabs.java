@@ -43,12 +43,12 @@ public class ModCreativeTabs {
                         // Nether Ores
                         output.accept(ModItems.NETHER_COAL_ORE);
                         output.accept(ModItems.NETHER_COPPER_ORE);
-                        //output.accept(ModItems.NETHER_IRON_ORE);
+                        output.accept(ModItems.NETHER_IRON_ORE);
                         output.accept(Items.NETHER_GOLD_ORE);
-                        //output.accept(ModItems.NETHER_REDSTONE_ORE);
-                        //output.accept(ModItems.NETHER_LAPIS_ORE);
-                        //output.accept(ModItems.NETHER_DIAMOND_ORE);
-                        //output.accept(ModItems.NETHER_EMERALD_ORE);
+                        output.accept(ModItems.NETHER_REDSTONE_ORE);
+                        output.accept(ModItems.NETHER_LAPIS_ORE);
+                        output.accept(ModItems.NETHER_DIAMOND_ORE);
+                        output.accept(ModItems.NETHER_EMERALD_ORE);
                         output.accept(Items.NETHER_QUARTZ_ORE);
                         output.accept(Items.ANCIENT_DEBRIS);
 

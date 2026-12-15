@@ -31,5 +31,10 @@
   "block.moreofdemores.granite_emerald_ore": "Granite Emerald Ore",
   "block.moreofdemores.granite_lapis_ore": "Granite Lapis Lazuli Ore",
   "block.moreofdemores.granite_quartz_ore": "Granite Nether Quartz Ore",
-  "block.moreofdemores.granite_redstone_ore": "Granite Redstone Ore"
+  "block.moreofdemores.granite_redstone_ore": "Granite Redstone Ore",
+  "block.moreofdemores.nether_iron_ore": "Nether Iron Ore",
+  "block.moreofdemores.nether_redstone_ore": "Nether Redstone Ore",
+  "block.moreofdemores.nether_emerald_ore": "Nether Emerald Ore",
+  "block.moreofdemores.nether_lapis_ore": "Nether Lapis Ore",
+  "block.moreofdemores.nether_diamond_ore": "Nether Diamond Ore"
 }

@@ -9,6 +9,8 @@
     "moreofdemores:nether_copper_ore",
     "moreofdemores:granite_iron_ore",
     "moreofdemores:granite_lapis_ore",
-    "moreofdemores:granite_copper_ore"
+    "moreofdemores:granite_copper_ore",
+    "moreofdemores:nether_iron_ore",
+    "moreofdemores:nether_lapis_ore"
   ]
 }

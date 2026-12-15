@@ -11,6 +11,9 @@
     "moreofdemores:granite_diamond_ore",
     "moreofdemores:granite_emerald_ore",
     "moreofdemores:granite_redstone_ore",
-    "moreofdemores:granite_gold_ore"
+    "moreofdemores:granite_gold_ore",
+    "moreofdemores:nether_redstone_ore",
+    "moreofdemores:nether_emerald_ore",
+    "moreofdemores:nether_diamond_ore"
   ]
 }

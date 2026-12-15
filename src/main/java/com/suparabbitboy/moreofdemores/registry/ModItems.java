@@ -107,4 +107,19 @@ public class ModItems {
 
     public static final DeferredItem<BlockItem> GRANITE_REDSTONE_ORE =
             ITEMS.registerSimpleBlockItem(ModBlocks.GRANITE_REDSTONE_ORE);
+
+    public static final DeferredItem<BlockItem> NETHER_REDSTONE_ORE =
+            ITEMS.registerSimpleBlockItem(ModBlocks.NETHER_REDSTONE_ORE);
+
+    public static final DeferredItem<BlockItem> NETHER_IRON_ORE =
+            ITEMS.registerSimpleBlockItem(ModBlocks.NETHER_IRON_ORE);
+
+    public static final DeferredItem<BlockItem> NETHER_EMERALD_ORE =
+            ITEMS.registerSimpleBlockItem(ModBlocks.NETHER_EMERALD_ORE);
+
+    public static final DeferredItem<BlockItem> NETHER_DIAMOND_ORE =
+            ITEMS.registerSimpleBlockItem(ModBlocks.NETHER_DIAMOND_ORE);
+
+    public static final DeferredItem<BlockItem> NETHER_LAPIS_ORE =
+            ITEMS.registerSimpleBlockItem(ModBlocks.NETHER_LAPIS_ORE);
 }

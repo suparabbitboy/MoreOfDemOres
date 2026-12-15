@@ -1,7 +1,8 @@
 {
   "pack": {
-    "description": "Makes Nether Gold Ore use the standard Gold Ore texture.",
-    "min_format": 10,
-    "max_format": 1000
+    "pack_format": 88,
+    "min_format": [69],
+    "max_format": [88],
+    "description": "Makes Nether Gold Ore use the default Gold Ore texture."
   }
 }
