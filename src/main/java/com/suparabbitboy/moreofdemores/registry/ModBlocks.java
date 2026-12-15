@@ -64,10 +64,10 @@ public class ModBlocks {
                             .sound(SoundType.TUFF)
             );
 
-    public static final DeferredBlock<TuffRedstoneOreBlock> TUFF_REDSTONE_ORE =
+    public static final DeferredBlock<CustomRedstoneOreBlock> TUFF_REDSTONE_ORE =
             BLOCKS.registerBlock(
                     "tuff_redstone_ore",
-                    TuffRedstoneOreBlock::new,
+                    CustomRedstoneOreBlock::new,
                     properties -> properties
                             .destroyTime(1.5F)
                             .explosionResistance(6.0F)
@@ -169,10 +169,10 @@ public class ModBlocks {
                             .sound(SoundType.STONE)
             );
 
-    public static final DeferredBlock<AndesiteRedstoneOreBlock> ANDESITE_REDSTONE_ORE =
+    public static final DeferredBlock<CustomRedstoneOreBlock> ANDESITE_REDSTONE_ORE =
             BLOCKS.registerBlock(
                     "andesite_redstone_ore",
-                    AndesiteRedstoneOreBlock::new,
+                    CustomRedstoneOreBlock::new,
                     properties -> properties
                             .destroyTime(1.5F)
                             .explosionResistance(6.0F)
@@ -321,15 +321,68 @@ public class ModBlocks {
                             .sound(SoundType.NETHERRACK)
             );
 
-    public static final DeferredBlock<AndesiteRedstoneOreBlock> GRANITE_REDSTONE_ORE =
+    public static final DeferredBlock<CustomRedstoneOreBlock> GRANITE_REDSTONE_ORE =
             BLOCKS.registerBlock(
                     "granite_redstone_ore",
-                    AndesiteRedstoneOreBlock::new,
+                    CustomRedstoneOreBlock::new,
                     properties -> properties
                             .destroyTime(1.5F)
                             .explosionResistance(6.0F)
                             .requiresCorrectToolForDrops()
                             .sound(SoundType.STONE)
                             .lightLevel(state -> state.getValue(RedStoneOreBlock.LIT) ? 9 : 0)
+            );
+
+    // Nether
+    public static final DeferredBlock<Block> NETHER_IRON_ORE =
+            BLOCKS.registerSimpleBlock(
+                    "nether_iron_ore",
+                    properties -> properties
+                            .destroyTime(0.4F)
+                            .explosionResistance(6.0F)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.NETHERRACK)
+            );
+
+    public static final DeferredBlock<CustomRedstoneOreBlock> NETHER_REDSTONE_ORE =
+            BLOCKS.registerBlock(
+                    "nether_redstone_ore",
+                    CustomRedstoneOreBlock::new,
+                    properties -> properties
+                            .destroyTime(0.4F)
+                            .explosionResistance(6.0F)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.NETHERRACK)
+                            .lightLevel(state -> state.getValue(RedStoneOreBlock.LIT) ? 9 : 0)
+            );
+
+    public static final DeferredBlock<Block> NETHER_EMERALD_ORE =
+            BLOCKS.registerSimpleBlock(
+                    "nether_emerald_ore",
+                    properties -> properties
+                            .destroyTime(0.4F)
+                            .explosionResistance(6.0F)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.NETHERRACK)
+            );
+
+    public static final DeferredBlock<Block> NETHER_LAPIS_ORE =
+            BLOCKS.registerSimpleBlock(
+                    "nether_lapis_ore",
+                    properties -> properties
+                            .destroyTime(0.4F)
+                            .explosionResistance(6.0F)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.NETHERRACK)
+            );
+
+    public static final DeferredBlock<Block> NETHER_DIAMOND_ORE =
+            BLOCKS.registerSimpleBlock(
+                    "nether_diamond_ore",
+                    properties -> properties
+                            .destroyTime(0.4F)
+                            .explosionResistance(6.0F)
+                            .requiresCorrectToolForDrops()
+                            .sound(SoundType.NETHERRACK)
             );
 }

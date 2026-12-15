@@ -2,9 +2,9 @@ package com.suparabbitboy.moreofdemores.registry;
 
 import net.minecraft.world.level.block.RedStoneOreBlock;
 
-public class AndesiteRedstoneOreBlock extends RedStoneOreBlock {
+public class CustomRedstoneOreBlock extends RedStoneOreBlock {
 
-    public AndesiteRedstoneOreBlock(Properties properties) {
+    public CustomRedstoneOreBlock(Properties properties) {
         super(properties);
     }
 }
